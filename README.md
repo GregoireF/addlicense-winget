@@ -2,7 +2,6 @@
 
 > WinGet automation — submits [addlicense](https://github.com/GregoireF/addlicense) releases to [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs).
 
-[![Submit workflow](https://github.com/GregoireF/addlicense-winget/actions/workflows/submit.yml/badge.svg)](https://github.com/GregoireF/addlicense-winget/actions/workflows/submit.yml)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/GregoireF/addlicense-winget/badge)](https://securityscorecards.dev/viewer/?uri=github.com/GregoireF/addlicense-winget)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
